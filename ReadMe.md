@@ -41,18 +41,3 @@
 <br>
 <br>
 
-<div align="center" class="todo" style="display: flex; flex-flow: column">
-<details close>
-<br>
-<table align="center">
-	<tr>
-		<td width="1200px">
-        <img align="center" src="https://github-readme-stats.vercel.app/api?username=AikePetunia&theme=shadow_red&show_icons=true&bg_color=0D1117&hide_border=true&count_private=true" draggable="false">
-		</td>
-		<td width="1200px">
-        <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AikePetunia&theme=shadow_red&layout=compact&bg_color=0D1117&hide_border=true" draggable="false">
-		</td>
-	</tr>
-</table>
-</details>
-

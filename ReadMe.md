@@ -1,5 +1,5 @@
 <div align="center" style="display: flex; flex-flow: column wrap;">
-	<a href="https://wakatime.com/@54678065-0087-4979-9e08-064a298c654" >
+	<a href="https://wakatime.com/@AikePetunia" >
 	 	<img src="https://wakatime.com/badge/user/54678065-0087-4979-9e08-064a298c654a.svg" alt="Total time coded since Oct 22 2023" />
 	</a>
 	<br>

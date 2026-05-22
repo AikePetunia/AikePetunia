@@ -44,6 +44,7 @@
 		  <a href="https://aike.tech/">
              <img src="https://aike.tech/static/media/myWeb.a3faa4248519930d8313.gif" alt="">
           </a>
+		  <br>
           <a href="https://aike.tech/blog"> Blog </a>
 	  </div>
 <br>

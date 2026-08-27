@@ -14,9 +14,12 @@
 <div align="center" class="skills" style="display: flex; flex-flow: column wrap">
 	<details close>
 	<summary>Skills</summary><br>
-		<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,react,haskell,c,python,nodejs,tailwind" /> 
+		<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,ts,react,tailwind" />
 		<img src="https://developer.playcanvas.com/img/playcanvas.webp" alt="PlayCanvas" width="48" height="48"/>
 		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9bsC17sEuS2OqQ2NmsHDxP8jB3E8BGHjH6A&s" alt="Hostinger" width="48" height="48"/>
+		<img src="https://skillicons.dev/icons?i=haskell,c,python,nodejs,express,supabase,aws,cloudflare" /><br>
+		<img src="https://img.shields.io/badge/-Assembly-343a40?style=flat-square" alt="Assembly" />
+	</details>
 	<details close>
 	<summary>Frameworks & Other stuff</summary>
 		<br>
@@ -29,14 +32,14 @@
 	<details close> 
 		<summary> skills that I want to learn/learning</summary>
 		<br>
-		<img src="https://skillicons.dev/icons?i=vue,postgres,java,maven,spring,sass,jenkins,aws,rust,cloudflare,docker"/><br>
+		<img src="https://skillicons.dev/icons?i=vue,java,maven,spring,sass,jenkins,docker,rust"/><br>
 	</details>
 </div>
 <br>
 <div align="center">
   <a align="center" href="https://discord.com/users/433637449307127822">
-    <img align="center" src="https://lanyard-profile-readme.vercel.app/api/433637449307127822?theme=dark&animated=true&hideDiscrim=true&borderRadius=30px&hideStatus=true"
-      </a>
+    <img align="center" src="https://lanyard-profile-readme.vercel.app/api/433637449307127822?theme=dark&animated=true&hideDiscrim=true&borderRadius=30px&hideStatus=true" />
+  </a>
 </div>  
 <br>
 <br>
@@ -49,4 +52,3 @@
 	  </div>
 <br>
 <br>
-

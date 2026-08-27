@@ -25,6 +25,7 @@
 		<br>
 		<img src="https://skillicons.dev/icons?i=git,github,obsidian,arch,debian,vscode,pycharm,sklearn,md,linux,unity,windows" /> 
         <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.png" alt="Antigravity" width="48" height="48"/>
+        <img src="https://images.seeklogo.com/logo-png/68/1/claude-code-logo-png_seeklogo-681795.png" alt="Claude Code" width="48" height="48"/>
 		<img src="https://ms-playwright.gallerycdn.vsassets.io/extensions/ms-playwright/playwright/1.1.15/1749049892255/Microsoft.VisualStudio.Services.Icons.Default" alt="playwright" width="48" height="48"/>
 		<img src="https://avatars.githubusercontent.com/u/5192682?s=280&v=4" alt="Xournalpp" width="48" height="48"/>
 		<img src="https://skillicons.dev/icons?i=instagram,gmail,discord,twitter,figma,sublime,postman,vercel" /> 

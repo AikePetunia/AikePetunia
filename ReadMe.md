@@ -27,9 +27,9 @@
 		<img src="https://skillicons.dev/icons?i=instagram,gmail,discord,twitter,figma,sublime,postman,vercel" /> 
 	</details>
 	<details close> 
-		<summary> skills that I want to learn</summary>
+		<summary> skills that I want to learn/learning</summary>
 		<br>
-		<img src="https://skillicons.dev/icons?i=vue,postgres,java,maven,spring,sass,jenkins,aws,cloudflare,docker"/><br>
+		<img src="https://skillicons.dev/icons?i=vue,postgres,java,maven,spring,sass,jenkins,aws,rust,cloudflare,docker"/><br>
 	</details>
 </div>
 <br>

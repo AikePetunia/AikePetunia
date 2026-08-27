@@ -6,7 +6,7 @@
 
       🎓 Computer Science @FAMAF, UNC.
       🎮 Code • Math  • Hardware
-      📚 Eager to learn
+      📚 Currently learning rust & studying at uni
       🏳️‍⚧️
       🌟 She / Her, 20yo
 

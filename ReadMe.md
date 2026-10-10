@@ -6,7 +6,7 @@
 
       🎓 Computer Science @FAMAF, UNC.
       🎮 Code • Math  • Hardware
-      📚 Currently learning rust & studying at uni
+      📚 Learning rust, studying at uni & Hornerito
       🏳️‍⚧️
       🌟 She / Her, 20yo
 

@@ -1,55 +1,92 @@
-<div align="center" style="display: flex; flex-flow: column wrap;">
-	<a href="https://wakatime.com/@AikePetunia" >
-	 	<img src="https://wakatime.com/badge/user/54678065-0087-4979-9e08-064a298c654a.svg" alt="Total time coded since Oct 22 2023" />
-	</a>
-	<br>
+<p align="center">
+  <a href="https://wakatime.com/@AikePetunia"><img src="https://img.shields.io/wakatime/user/54678065-0087-4979-9e08-064a298c654a?color=000000&labelColor=555&label=coded" alt="Total time coded since Oct 22 2023" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AikePetunia&color=000000" alt="Profile views" />
+</p>
 
-      🎓 Computer Science @FAMAF, UNC.
-      🎮 Code • Math  • Hardware
-      📚 Learning rust, studying at uni & Hornerito
-      🏳️‍⚧️
-      🌟 She / Her, 20yo
+<h2 align="center">🌱 Hi, I'm Aike</h2>
 
-</div>
-<div align="center" class="skills" style="display: flex; flex-flow: column wrap">
-	<details close>
-	<summary>Skills</summary><br>
-		<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,ts,react,tailwind" />
-		<img src="https://developer.playcanvas.com/img/playcanvas.webp" alt="PlayCanvas" width="48" height="48"/>
-		<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9bsC17sEuS2OqQ2NmsHDxP8jB3E8BGHjH6A&s" alt="Hostinger" width="48" height="48"/>
-		<img src="https://skillicons.dev/icons?i=haskell,c,python,nodejs,express,supabase,aws,cloudflare" /><br>
-		<img src="https://img.shields.io/badge/-Assembly-343a40?style=flat-square" alt="Assembly" />
-	</details>
-	<details close>
-	<summary>Frameworks & Other stuff</summary>
-		<br>
-		<img src="https://skillicons.dev/icons?i=git,github,obsidian,arch,debian,vscode,pycharm,sklearn,md,linux,unity,windows" /> 
-        <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.png" alt="Antigravity" width="48" height="48"/>
-        <img src="https://images.seeklogo.com/logo-png/68/1/claude-code-logo-png_seeklogo-681795.png" alt="Claude Code" width="48" height="48"/>
-		<img src="https://ms-playwright.gallerycdn.vsassets.io/extensions/ms-playwright/playwright/1.1.15/1749049892255/Microsoft.VisualStudio.Services.Icons.Default" alt="playwright" width="48" height="48"/>
-		<img src="https://avatars.githubusercontent.com/u/5192682?s=280&v=4" alt="Xournalpp" width="48" height="48"/>
-		<img src="https://skillicons.dev/icons?i=instagram,gmail,discord,twitter,figma,sublime,postman,vercel" /> 
-	</details>
-	<details close> 
-		<summary> skills that I want to learn/learning</summary>
-		<br>
-		<img src="https://skillicons.dev/icons?i=vue,java,maven,spring,sass,jenkins,docker,rust"/><br>
-	</details>
-</div>
+<p align="center">
+  Interactive 3D on the web · Fullstack · CS @ FAMAF, UNC<br>
+  She/Her 🏳️‍⚧️ · ESP / ENG / PT · <a href="https://aike-is-a.dev.ar">Website</a> · <a href="https://aike-is-a.dev.ar/blog">Blog</a>
+</p>
+
+<details open>
+<summary><b>🧊 Projects I built for work</b></summary>
 <br>
-<div align="center">
-  <a align="center" href="https://discord.com/users/433637449307127822">
-    <img align="center" src="https://lanyard-profile-readme.vercel.app/api/433637449307127822?theme=dark&animated=true&hideDiscrim=true&borderRadius=30px&hideStatus=true" />
-  </a>
-</div>  
+
+**Inverte** · Interactive 3D masterplans with PlayCanvas / WebGL. I built the logic, front end and 3D interaction, plus a versioned SDK on AWS + CDN: changing one number updates a project to the new version.
+
+🏙️ [Mundo Inverte](https://mundoinverte.com/) · [Campo Chico](https://apps.mundoinverte.com/campochico/) · [Parque Francisco](https://apps.mundoinverte.com/parquefrancisco/) · [Domselaar Centro](https://apps.mundoinverte.com/domselaarcentro/) · [La Calandria II](https://apps.mundoinverte.com/calandriaII/) · [Greenville III](https://apps.mundoinverte.com/greenvilleIII/) · [Azahares de Apolón](https://apps.mundoinverte.com/azaharesdeapolon/) · and more
+
+🐦 **[Hornerito](https://hornerito.ar)** · Co-founder. Websites for local businesses, built with agent-orchestrated pipelines: from the client's content to optimized images, SEO and deploy on Cloudflare.
+
+</details>
+
+<details open>
+<summary><b>✨ Personal projects</b></summary>
 <br>
+
+- 🧉 [ARmar](https://armar.dev/) Hardware price comparison for Argentine stores, with scrapers and an ML classifier. TypeScript, JavaScript, Python, Supabase. [[front]](https://github.com/AikePetunia/ARmar-Frontend) [[back]](https://github.com/AikePetunia/ARmar-backend)
+- 🕰️ [Historias en el tiempo](https://hi-en-el-tiempo.vercel.app) Fan-made interactive timeline for the [Historias Innecesarias](https://www.youtube.com/@Historias.Innecesarias) YouTube channel. Front-end only, built with Astro. [[code]](https://github.com/AikePetunia/historias-innecesarias-timeline)
+- 🐈 [Annoying Cat](https://addons.mozilla.org/firefox/addon/annoying-cat/) Firefox add-on that stops infinite scrolling. HTML, CSS, JavaScript. [[code]](https://github.com/AikePetunia/annoying-cat)
+- 🐚 [myshell](https://github.com/AikePetunia/myshell-rust) A Unix shell with working pipes and background jobs. Pure Rust.
+- 🗂️ Operating Systems team labs: FAT32 on FUSE, xv6 semaphores and a C shell.
+- 🌷 [Personal website](https://aike-is-a.dev.ar/) My corner of the internet. React, TypeScript. [[code]](https://github.com/AikePetunia/aike.tech---Frontend)
+- 🪟 [Hyprland](https://github.com/AikePetunia/Hyprland) My rice.
+
+</details>
+
+<details>
+<summary><b>🛠️ Tech stack</b></summary>
 <br>
-	  <div align="center" class="skills" style="display: flex; flex-flow: column wrap">
-		  <a href="https://aike.tech/">
-             <img src="https://aike.tech/static/media/myWeb.a3faa4248519930d8313.gif" alt="">
-          </a>
-		  <br>
-          <a href="https://aike.tech/blog"> Blog </a>
-	  </div>
+
+<p align="center"><b>Web & 3D</b></p>
+<p align="center">
+  <img src="https://developer.playcanvas.com/img/playcanvas.webp" alt="PlayCanvas" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css" />
+</p>
+
+<p align="center"><b>Backend & cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,aws,cloudflare,vercel" />
+</p>
+
+<p align="center"><b>Low-level & university</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,rust,python,haskell,sklearn" /><br>
+  <img src="https://img.shields.io/badge/-Assembly-000000?style=flat-square" alt="Assembly" />
+</p>
+
+<p align="center"><b>Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,arch,debian,windows,vscode,pycharm,sublime,obsidian,md,figma,postman,unity" /><br>
+  <img src="https://images.seeklogo.com/logo-png/68/1/claude-code-logo-png_seeklogo-681795.png" alt="Claude Code" width="48" height="48"/>
+  <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.png" alt="Antigravity" width="48" height="48"/>
+  <img src="https://ms-playwright.gallerycdn.vsassets.io/extensions/ms-playwright/playwright/1.1.15/1749049892255/Microsoft.VisualStudio.Services.Icons.Default" alt="Playwright" width="48" height="48"/>
+</p>
+
+<details>
+<summary><b>🌱 Want to learn sometime</b></summary>
 <br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,vue,java,spring,maven,sass,jenkins" />
+</p>
+
+</details>
+
+</details>
+
+<details open>
+<summary><b>📈 Activity</b></summary>
 <br>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AikePetunia&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&stroke=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" alt="Streak" />
+</p>
+
+</details>
+
+<p align="center">
+  <a href="https://aike-is-a.dev.ar/"><img src="https://aike-is-a.dev.ar/static/media/myWeb.a3faa4248519930d8313.gif" alt="aike-is-a.dev.ar"></a>
+</p>

@@ -30,7 +30,7 @@
 - 🕰️ [Historias en el tiempo](https://hi-en-el-tiempo.vercel.app) Fan-made interactive timeline for the [Historias Innecesarias](https://www.youtube.com/@Historias.Innecesarias) YouTube channel. Front-end only, built with Astro. [[code]](https://github.com/AikePetunia/historias-innecesarias-timeline)
 - 🐈 [Annoying Cat](https://addons.mozilla.org/firefox/addon/annoying-cat/) Firefox add-on that stops infinite scrolling. HTML, CSS, JavaScript. [[code]](https://github.com/AikePetunia/annoying-cat)
 - 🐚 [myshell](https://github.com/AikePetunia/myshell-rust) A Unix shell with working pipes and background jobs. Pure Rust.
-- 🗂️ Operating Systems team labs: FAT32 on FUSE, xv6 semaphores and a C shell. Code coming soon.
+- 🗂️ Operating Systems team labs, in C: [FAT32 with web visualizer for recovering files on FUSE](https://github.com/AikePetunia/FUSE) · [xv6 semaphores](https://github.com/AikePetunia/xv6-semaphores-) · [shell on C](https://github.com/AikePetunia/C-shell)
 - 🌷 [Personal website](https://aike-is-a.dev.ar/) My corner of the internet. React, TypeScript. [[code]](https://github.com/AikePetunia/aike.tech---Frontend)
 - 🪟 [Hyprland](https://github.com/AikePetunia/Hyprland) My rice.
 

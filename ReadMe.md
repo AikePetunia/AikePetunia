@@ -10,7 +10,7 @@
   She/Her 🏳️‍⚧️ · ESP / ENG / PT · <a href="https://aike-is-a.dev.ar">Website</a> · <a href="https://aike-is-a.dev.ar/blog">Blog</a>
 </p>
 
-<details open>
+<details close>
 <summary><b>🧊 Projects I built for work</b></summary>
 <br>
 
@@ -30,31 +30,26 @@
 - 🕰️ [Historias en el tiempo](https://hi-en-el-tiempo.vercel.app) Fan-made interactive timeline for the [Historias Innecesarias](https://www.youtube.com/@Historias.Innecesarias) YouTube channel. Front-end only, built with Astro. [[code]](https://github.com/AikePetunia/historias-innecesarias-timeline)
 - 🐈 [Annoying Cat](https://addons.mozilla.org/firefox/addon/annoying-cat/) Firefox add-on that stops infinite scrolling. HTML, CSS, JavaScript. [[code]](https://github.com/AikePetunia/annoying-cat)
 - 🐚 [myshell](https://github.com/AikePetunia/myshell-rust) A Unix shell with working pipes and background jobs. Pure Rust.
-- 🗂️ Operating Systems team labs: FAT32 on FUSE, xv6 semaphores and a C shell.
+- 🗂️ Operating Systems team labs: FAT32 on FUSE, xv6 semaphores and a C shell. Code coming soon.
 - 🌷 [Personal website](https://aike-is-a.dev.ar/) My corner of the internet. React, TypeScript. [[code]](https://github.com/AikePetunia/aike.tech---Frontend)
 - 🪟 [Hyprland](https://github.com/AikePetunia/Hyprland) My rice.
 
 </details>
 
-<details>
+<details open>
 <summary><b>🛠️ Tech stack</b></summary>
 <br>
 
 <p align="center"><b>Web & 3D</b></p>
 <p align="center">
   <img src="https://developer.playcanvas.com/img/playcanvas.webp" alt="PlayCanvas" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,c,rust,python,haskell,sklearn" />
+    <img src="https://img.shields.io/badge/-Assembly-000000?style=flat-square" alt="Assembly" />
 </p>
 
 <p align="center"><b>Backend & cloud</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,aws,cloudflare,vercel" />
-</p>
-
-<p align="center"><b>Low-level & university</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,rust,python,haskell,sklearn" /><br>
-  <img src="https://img.shields.io/badge/-Assembly-000000?style=flat-square" alt="Assembly" />
 </p>
 
 <p align="center"><b>Tools</b></p>
@@ -72,7 +67,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,vue,java,spring,maven,sass,jenkins" />
 </p>
-
 </details>
 
 </details>

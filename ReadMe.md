@@ -6,11 +6,11 @@
 <h2 align="center">🌱 Hi, I'm Aike</h2>
 
 <p align="center">
-  Interactive 3D on the web · Fullstack · CS @ FAMAF, UNC<br>
-  She/Her 🏳️‍⚧️ · ESP / ENG / PT · <a href="https://aike-is-a.dev.ar">Website</a> · <a href="https://aike-is-a.dev.ar/blog">Blog</a>
+  3D on the web (WebGL/PlayCanvas) · Fullstack · CS at FAMAF, UNC<br>
+  She/Her/Any 🏳️‍⚧️ · ESP / ENG / PT · <a href="https://aike-is-a.dev.ar">Website</a> · <a href="https://aike-is-a.dev.ar/blog">Blog</a>
 </p>
 
-<details close>
+<details>
 <summary><b>🧊 Projects I built for work</b></summary>
 <br>
 
@@ -26,7 +26,7 @@
 <summary><b>✨ Personal projects</b></summary>
 <br>
 
-- 🧉 [ARmar](https://armar.dev/) Hardware price comparison for Argentine stores, with scrapers and an ML classifier. TypeScript, JavaScript, Python, Supabase. [[front]](https://github.com/AikePetunia/ARmar-Frontend) [[back]](https://github.com/AikePetunia/ARmar-backend)
+- 🧉 [ARmar](https://armar.dev/) Hardware & gameroom price comparison for Argentine stores, with scrapers and an ML classifier. TypeScript, JavaScript, Python, Supabase, etc. [[front]](https://github.com/AikePetunia/ARmar-Frontend) [[back]](https://github.com/AikePetunia/ARmar-backend)
 - 🕰️ [Historias en el tiempo](https://hi-en-el-tiempo.vercel.app) Fan-made interactive timeline for the [Historias Innecesarias](https://www.youtube.com/@Historias.Innecesarias) YouTube channel. Front-end only, built with Astro. [[code]](https://github.com/AikePetunia/historias-innecesarias-timeline)
 - 🐈 [Annoying Cat](https://addons.mozilla.org/firefox/addon/annoying-cat/) Firefox add-on that stops infinite scrolling. HTML, CSS, JavaScript. [[code]](https://github.com/AikePetunia/annoying-cat)
 - 🐚 [myshell](https://github.com/AikePetunia/myshell-rust) A Unix shell with working pipes and background jobs. Pure Rust.
@@ -40,7 +40,7 @@
 <summary><b>🛠️ Tech stack</b></summary>
 <br>
 
-<p align="center"><b>Web & 3D</b></p>
+<p align="center"><b>Languages, web & 3D</b></p>
 <p align="center">
   <img src="https://developer.playcanvas.com/img/playcanvas.webp" alt="PlayCanvas" width="48" height="48"/>
   <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,c,rust,python,haskell,sklearn" />
@@ -71,15 +71,9 @@
 
 </details>
 
-<details open>
-<summary><b>📈 Activity</b></summary>
-<br>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AikePetunia&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&stroke=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" alt="Streak" />
 </p>
-
-</details>
 
 <p align="center">
   <a href="https://aike-is-a.dev.ar/"><img src="https://aike-is-a.dev.ar/static/media/myWeb.a3faa4248519930d8313.gif" alt="aike-is-a.dev.ar"></a>

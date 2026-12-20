@@ -33,6 +33,7 @@
 - 🗂️ Operating Systems team labs, in C: [FAT32 with web visualizer for recovering files on FUSE](https://github.com/AikePetunia/FUSE) · [xv6 semaphores](https://github.com/AikePetunia/xv6-semaphores-) · [shell on C](https://github.com/AikePetunia/C-shell)
 - 🌷 [Personal website](https://aike-is-a.dev.ar/) My corner of the internet. React, TypeScript. [[code]](https://github.com/AikePetunia/aike.tech---Frontend)
 - 🪟 [Hyprland](https://github.com/AikePetunia/Hyprland) My rice.
+- 🗣️ [yapping chat !](https://github.com/AikePetunia/yapping-chat) chat for yappers with using websockets
 
 </details>
 
